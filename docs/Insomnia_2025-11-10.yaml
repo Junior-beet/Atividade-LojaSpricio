@@ -1,0 +1,205 @@
+type: collection.insomnia.rest/5.0
+name: My first collection
+meta:
+  id: wrk_c25ba7d75c3d47fa81fdd89ac14c41db
+  created: 1760984565893
+  modified: 1760984565893
+  description: ""
+collection:
+  - url: localhost:8081/produtos/6
+    name: My first request
+    meta:
+      id: req_f8206073db104049883e272f9bd72f4b
+      created: 1760984565903
+      modified: 1761578046948
+      isPrivate: false
+      description: ""
+      sortKey: -1761569547702
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"descricao": "Tom",
+        	"valor": 180.00
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8081/clientes
+    name: New Request
+    meta:
+      id: req_677a2b98124f4c12ba3f0af70f9fcbc2
+      created: 1761569534780
+      modified: 1762776608868
+      isPrivate: false
+      description: ""
+      sortKey: -1761569547652
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        "nome":"jasiel",
+        "cpf":12345678901
+
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8081/produtos
+    name: New Request
+    meta:
+      id: req_e9520601dece4e2e9cb37024c6f06b8b
+      created: 1761569547602
+      modified: 1761578112976
+      isPrivate: false
+      description: ""
+      sortKey: -1761569547677
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        "descricao":"TOM",
+        "valor":180
+
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8081/produtos/12
+    name: New Request
+    meta:
+      id: req_35f32620f9ec42aebc1d149c9bf5bffe
+      created: 1761581493995
+      modified: 1761582943360
+      isPrivate: false
+      description: ""
+      sortKey: -1761581493995
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - name: Clientes
+    meta:
+      id: fld_ca3924b649394793bc2c306d36037b80
+      created: 1761583707004
+      modified: 1761583707004
+      sortKey: -1761583707004
+      description: ""
+    children:
+      - url: ""
+        name: New Request
+        meta:
+          id: req_c4f6c30e241b4255bd3d7fc419c14cc0
+          created: 1761583711941
+          modified: 1761583730630
+          isPrivate: false
+          description: ""
+          sortKey: -1761583726146
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: New Request
+        meta:
+          id: req_d47c59bbf5c941ed96eed912198329e1
+          created: 1761583715856
+          modified: 1761583726396
+          isPrivate: false
+          description: ""
+          sortKey: -1761583726346
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: New Request
+        meta:
+          id: req_5ab6cfba05dd41499c24f433a7308499
+          created: 1761583718974
+          modified: 1761583728458
+          isPrivate: false
+          description: ""
+          sortKey: -1761583726246
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_69708681637e414a0918c108f54e721b319b1da5
+    created: 1760984565897
+    modified: 1760984565897
+environments:
+  name: Base Environment
+  meta:
+    id: env_69708681637e414a0918c108f54e721b319b1da5
+    created: 1760984565895
+    modified: 1760984565895
+    isPrivate: false
